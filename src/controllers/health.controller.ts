@@ -46,6 +46,7 @@ export const checkHealth = async (_req: Request, res: Response): Promise<void> =
     healthy = false;
     queueStatus = `ERROR: ${(err as Error).message}`;
   }
+  
 
   const responseBody = {
     success: healthy,
